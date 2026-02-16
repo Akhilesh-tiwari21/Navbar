@@ -1,0 +1,107 @@
+* {
+  margin : 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+    display : flex;
+    align-items : center;
+    justify-content : space-between;
+    padding : 13px 70px;
+    position : fixed;
+    width : 100%;
+    margin: 2px;
+    background-color: rgb(236, 236, 236);
+
+}
+
+section{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-size: 1.6rem;
+}
+
+section h2 {
+  color: red;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+.content a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: blue;
+}
+
+.content .button {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.icon {
+  display : none;
+}
+button {
+  width: 80px;
+  height: 45px;
+  font-size: 1rem;
+  border-radius: 15px;
+  border: none;
+}
+.log{
+  background-color: red;
+  color: white;
+  font-weight: 650;
+}
+.log:hover {
+  background-color: rgb(214, 59, 59);
+}
+.sign {
+  background-color: rgb(211, 210, 210);
+  font-weight: 650;
+  color:rgb(41, 41, 41);
+}
+.sign:hover{
+  background-color: rgb(194, 193, 193);
+}
+
+@media (max-width: 855px){
+  .icon {
+    display: block;
+  }
+
+  .content a{
+    display: none;
+    width: 20px;
+  }
+
+}
+
+@media (max-width: 600px){
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #button{
+    display: none;
+  }
+
+}
+
+@media(max-width: 400px){
+  section, .icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap : 25px;
+  }
+}
